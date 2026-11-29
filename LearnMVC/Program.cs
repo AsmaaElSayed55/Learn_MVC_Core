@@ -253,6 +253,30 @@ namespace LearnMVC
 
             #endregion
 
+            #region Architectural Pattern
+
+            // Layered / N-Tier Architecture  (MVC)
+            /*
+             * 1. Presentation Layer [MVC , Web ApPI , Desktop , Mobile] ==> interact with User ==> View  Business Logic Layer 
+             
+             * 2. Business Logic Layer [Class Library] ==> Business --> View Data Access Layer 
+             
+             * 3. Data Access Layer [Models , DbContext , Migrations , Repositories] ==> Database
+             */
+
+
+
+            // Monolithic Application (one app with one database [simple app])
+
+            // Microservice Application (Each Module with its database [Big App])
+
+
+
+            // Onion Architecture (API)
+
+
+            #endregion
+
             app.Run();
 
 
