@@ -18,6 +18,21 @@
                 <a href="/Home/ContactUs" class="btn btn-secondary m-3"> Contact Us </a>
                 <a href="/Account/Register" class="btn btn-info m-3"> Register </a>
                 <a href="/Account/SignIn" class="btn btn-danger m-3"> Sign In </a>
+                @* Html Helpers - Server Side Razor Helpers *@
+                @* .NET Framework ==> Generate html tags dynamically *@
+
+                @* @Html.ActionLink(linkText: "Privacy", actionName: "Privacy", controllerName: "Home", htmlAttributes: new
+                {
+                 @class="btn btn-warning m-3"   
+                },routeValues:null)
+                *@
+
+                <a asp-controller="Home"
+                   asp-action="Privacy"
+                   class="btn btn-warning">
+                    Privacy
+                </a>
+
             </nav>
         </center>
     </header>

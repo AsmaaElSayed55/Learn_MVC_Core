@@ -167,7 +167,7 @@ namespace LearnMVC
 
             // Sugar Way
             app.MapControllerRoute(name: "Default",
-                pattern: "{Controller=Movies}/{Action}/{Id:regex(^\\d{{2}}$)?}" // if not send controller name --> open Movies by Default
+                pattern: "{Controller=Home}/{Action=Index}/{Id:regex(^\\d{{2}}$)?}" // if not send controller name --> open Movies by Default
                );
 
 
