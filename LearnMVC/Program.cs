@@ -107,7 +107,9 @@ namespace LearnMVC
 
             #endregion
 
-              app.MapGet("/", () => "Hello World!"); // By Default URL
+              //app.MapGet("/", () => "Hello World!"); // By Default URL
+
+            app.UseStaticFiles(); // Get Static File From WWWroot
 
 
             #region Routing
@@ -227,15 +229,22 @@ namespace LearnMVC
 
             #region Install Bootstrap
 
+
+
             #endregion
 
 
             #region Views
 
+
+
+
             #endregion
 
 
             #region Layout & View Start
+
+
 
             #endregion
 

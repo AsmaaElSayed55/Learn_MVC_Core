@@ -1,0 +1,38 @@
+﻿<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title> Privacy </title>
+    <link href="~/lib/bootstrap/css/bootstrap.css" rel="stylesheet" />
+
+</head>
+<body>
+
+    <header>
+        <center>
+            <nav class="mt-5">
+                <a href="/Home/Index" class="btn btn-primary m-3"> Home </a>
+                <a href="/Home/Privacy" class="btn btn-warning m-3"> Privacy </a>
+                <a href="/Home/AboutUs" class="btn btn-success m-3"> About Us </a>
+                <a href="/Home/ContactUs" class="btn btn-secondary m-3"> Contact Us </a>
+                <a href="/Account/Register" class="btn btn-info m-3"> Register </a>
+                <a href="/Account/SignIn" class="btn btn-danger m-3"> Sign In </a>
+            </nav>
+        </center>
+    </header>
+
+    <div>
+        @RenderBody()
+    </div>
+
+    <footer>
+        <center>
+            <div class="mt-2">
+                <p> CopyRights &copy; Route @DateTime.Now.Year </p>
+            </div>
+        </center>
+    </footer>
+
+</body>
+</html>
